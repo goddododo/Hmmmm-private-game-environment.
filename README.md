@@ -1,4 +1,4 @@
 # Hmmmm-private-game-environment.
-https://script.google.com/macros/s/AKfycbyh_Q3Ugu9N5C98ieBb_gPTUqiWcQS2HkdQWAC4e5OS0qqdTNtJ242fzchmHf-T0pRysA/exec
-cheats:)
-https://script.google.com/macros/library/d/1KL8N8F-b_IjI_YINe6NmprECWi85HVF98kGrVstySpBmBvcv5d26pRJN/3
+https://script.google.com/macros/s/AKfycbxIIe2a89qltcJ79ksX3jyFyuhfGrHNqaz-qrHKE2_1roKxbv9sk1XKJXao9tI6LrDnHA/exec
+cheats:
+https://script.google.com/macros/s/AKfycbxESmbJm47s2WVeaiMjWE5HdeQMOf0nz4qVwjlt3tEA4sv9XgcdQ3sIdVgENLVTppQWcg/exec
